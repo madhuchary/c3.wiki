@@ -1,4 +1,4 @@
-Welcome to the c3 wiki!
+# Welcome to the c3 wiki!
 
 ## Technologies used
 
