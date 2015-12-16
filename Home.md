@@ -1,5 +1,8 @@
 # Welcome to the c3 wiki!
 
+***
+
+
 ## Technologies used
 
 ### 1. Linux - Ubunut 14.04
