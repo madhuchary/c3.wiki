@@ -3,7 +3,7 @@
 ## Technologies used
 
 ### 1. Linux - Ubunut 14.04
-< style="color:orange;" <a href="http://www.ubuntu.com/download/server/install-ubuntu-server" target=_blank>Installing Ubuntu Server</a> >
+<a style="color:orange;" ><a href="http://www.ubuntu.com/download/server/install-ubuntu-server" target=_blank>Installing Ubuntu Server</a>
 ### 2. Nginx 
 ### 3. MongoDB
 ### 4. OpenStack
