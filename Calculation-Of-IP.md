@@ -14,4 +14,4 @@
 
 
 
-**NOTE:** <a href="http://jodies.de/ipcalc">IP CALCULATION</a>
+**NOTE:** <a href="http://jodies.de/ipcalc" target="_blank">IP CALCULATION</a>
