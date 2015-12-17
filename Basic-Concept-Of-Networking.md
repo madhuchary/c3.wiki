@@ -1,7 +1,24 @@
-**Router**
+#####Router
+A router is a device where two or more networks connect.[(1)](https://en.wikipedia.org/wiki/Router_(computing))
+#####Switch
+Is a computer networking device that connects devices together on a computer network.[(2)]https://en.wikipedia.org/wiki/Network_switch
+#####<a href="Defination And Types">IP</a>
+The Internet Protocol (IP) is the method or protocol by which data is sent from one computer to another on the Internet.
 
-A router is a device where two or more networks connect.
+#####TCP
+TCP (Transmission Control Protocol) is a standard that defines how to establish and maintain a network conversation via which application programs can exchange data.
 
-**Switch**
+#####UDP
+User Datagram Protocol (UDP) is part of the Internet Protocol suite used by programs running on different computers on a network
 
-[I'm an inline-style link](https://www.google.com)
+#####Gateway
+A device used to connect two different networks, especially a connection to the Internet.
+    **OR**
+IP address of router.   
+
+#####<a href="Defination And Structure Of OSI Model">OSI Layer</a>
+
+#####<a href="Domain Name System">DNS</a>
+
+#####SUBNET
+A mask used to determine what subnet an IP address belongs to. 
