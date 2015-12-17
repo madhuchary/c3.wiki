@@ -5,7 +5,8 @@
 
 ### 1. Linux - Ubunut 14.04
 <a href="http://www.ubuntu.com/download/server/install-ubuntu-server" target="_blank" style="color:#ff6600;">Installing Ubuntu Server</a> 
-* Vi Editor
+* > Vi Editor
+" Welcome to Vi Editor
 
 
 
