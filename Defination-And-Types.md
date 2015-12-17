@@ -9,8 +9,8 @@ Each computer(Host)----> Unique Identities
 #####Class Of IP Address
 | Class | 1st Octet Decimal Range | 1st Octet High Order Bits |
 |-------| :-----------------------|:--------------------------|
-|A      |  0 - 127              |       1|
-|B      |128 – 191	        |       10|
-|C      |192 – 223	        |       110|
-|D      |224 – 239	        |       1110|
-|E      |240 – 254	        |       1111|
+| A |0 - 127   | 0    |
+| B |128 – 191 | 10   |
+| C |192 – 223 | 110  |
+| D |224 – 239 | 1110 |
+| E |240 – 254 | 1111 |
