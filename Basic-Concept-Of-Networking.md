@@ -18,8 +18,8 @@ TCP (Transmission Control Protocol) is a standard that defines how to establish 
 User Datagram Protocol (UDP) is part of the Internet Protocol suite used by programs running on different computers on a network
 
 #####Gateway
-*A device used to connect two different networks, especially a connection to the Internet.
-*IP address of router.   
+* A device used to connect two different networks, especially a connection to the Internet.
+* IP address of router.   
 
 #####<a href="Defination And Structure Of OSI Model">OSI Layer</a>
 
