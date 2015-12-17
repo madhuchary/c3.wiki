@@ -19,7 +19,9 @@ User Datagram Protocol (UDP) is part of the Internet Protocol suite used by prog
 
 #####Gateway
 A device used to connect two different networks, especially a connection to the Internet.
-    **OR**
+   
+ **OR**
+
 IP address of router.   
 
 #####<a href="Defination And Structure Of OSI Model">OSI Layer</a>
