@@ -2,7 +2,8 @@
 A router is a device where two or more networks connect.[(1)](https://en.wikipedia.org/wiki/Router_(computing))
 
 #####Switch
-Is a computer networking device that connects devices together on a computer network.[(2)](https://en.wikipedia.org/wiki/Network_switch)
+A portion of a network that shares a common address component. 
+**Subnet Mask** is a computer networking device that connects devices together on a computer network.[(2)](https://en.wikipedia.org/wiki/Network_switch)
 
 #####MAC
 Media Access Control address is a hardware address that uniquely identifies each node of a network.
