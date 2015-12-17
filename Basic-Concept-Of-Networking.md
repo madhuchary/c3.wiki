@@ -1,7 +1,9 @@
 #####Router
 A router is a device where two or more networks connect.[(1)](https://en.wikipedia.org/wiki/Router_(computing))
+
 #####Switch
-Is a computer networking device that connects devices together on a computer network.[(2)]https://en.wikipedia.org/wiki/Network_switch
+Is a computer networking device that connects devices together on a computer network.[(2)](https://en.wikipedia.org/wiki/Network_switch)
+
 #####<a href="Defination And Types">IP</a>
 The Internet Protocol (IP) is the method or protocol by which data is sent from one computer to another on the Internet.
 
