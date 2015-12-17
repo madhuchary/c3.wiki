@@ -16,13 +16,13 @@
 * 	- O - Above the line
 	
 **Cursor **
-* j - Down
-* h - left
-* k - up
-* l - right
-* G - End of the line
-* :10 - 1.10th line
-* :n - nth line
+* -j - Down
+* -h - left
+* -k - up
+* -l - right
+* -G - End of the line
+* -:10 - 1.10th line
+* -:n - nth line
  	
 **Update**
 * 	- cw - change word
