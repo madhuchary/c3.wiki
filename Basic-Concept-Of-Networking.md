@@ -7,15 +7,15 @@
 
 ### Write Mode
 ==========
-Insert 
-	* - i - insert left side of the cursor 
+**Insert** 
+*	- i - insert left side of the cursor 
 * 	- a - append to the right side of cursorl
 * 	- o - insert below the line ( new line )
 * 	- I - Beginning of the line
 * 	- A - End of the Line
 * 	- O - Above the line
 	
-Cursor 
+**Cursor **
 * j - Down
 * h - left
 * k - up
@@ -24,26 +24,26 @@ Cursor
 * :10 - 1.10th line
 * :n - nth line
  	
-Update
+**Update**
 * 	- cw - change word
 * 	- C - Change entire line
 * 	- r - replace one char
 * 	- R - Replace till esc is pressed 
 	
-Delete
+**Delete**
 * 	- dw - delete word
 * 	- d4w - delete 4 words
 * 	- dd - delete line
 * 	- 5dd - delete 5 lines
 	
-cut paste and copy paste
+**Cut paste and copy paste**
 * 	- dw - cut | p - paste
 * 	- dd - cut | p - paste
 * 	- yy - copy | p - paste
 
 * 	-J - join the lines
 	
-Command mode: esc + : 
+**Command mode: esc + :** 
 * 	- w - write
 * 	- q - quit
 * 	- q! - force quit
