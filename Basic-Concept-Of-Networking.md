@@ -8,7 +8,7 @@ A portion of a network that shares a common address component.
 #####MAC
 Media Access Control address is a hardware address that uniquely identifies each node of a network.
 
-#####<a href="Defination And Types">IP</a>
+#####<a href="Basic Concept Of IP">IP</a>
 The Internet Protocol (IP) is the method or protocol by which data is sent from one computer to another on the Internet.
 
 #####TCP
