@@ -22,5 +22,5 @@ Classless Inter-Domain Routing
 Is a method for allocating IP addresses and routing Internet Protocol.
 
 #####Calcualtion Of CIDR
-<a href="http://www.ipaddressguide.com/cidr" target="_blank">CIDR></a>
+<a href="http://www.ipaddressguide.com/cidr" target="_blank">CIDR</a>
 
