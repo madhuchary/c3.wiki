@@ -14,3 +14,13 @@ Each computer(Host)----> Unique Identities
 | C |192 – 223 | 110  |
 | D |224 – 239 | 1110 |
 | E |240 – 254 | 1111 |
+
+
+####CIDR
+Classless Inter-Domain Routing
+
+Is a method for allocating IP addresses and routing Internet Protocol.
+
+#####Calcualtion Of CIDR
+<a href="http://www.ipaddressguide.com/cidr" target="_blank">CIDR></a>
+
